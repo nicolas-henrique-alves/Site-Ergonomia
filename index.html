@@ -1,55 +1,161 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ergonomia no Ambiente de Trabalho</title>
+    <meta name="description" content="Conheça os princípios da ergonomia e veja como criar ambientes de trabalho mais seguros, saudáveis e confortáveis.">
+    <meta name="theme-color" content="#071b33">
+    <title>Ergonomia | Saúde, segurança e desempenho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
+    <header class="topbar">
+        <a class="brand" href="#inicio" aria-label="Ergonomia - início">
+            <span class="brand-mark">E</span>
+            <span>ERGONOMIA<span class="brand-dot">.</span></span>
+        </a>
 
-    <header>
-        <h1>Ergonomia no Ambiente de Trabalho</h1>
-        <p>Saúde, conforto e qualidade de vida</p>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="navigation" id="menu-principal" aria-label="Navegação principal">
+            <a href="#inicio" class="nav-link active">Início</a>
+            <a href="#conceito" class="nav-link">O que é</a>
+            <a href="#beneficios" class="nav-link">Benefícios</a>
+            <a href="#riscos" class="nav-link">Riscos</a>
+            <a href="#prevencao" class="nav-link">Prevenção</a>
+        </nav>
     </header>
 
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="#">O que é Ergonomia?</a>
-        <a href="#">Benefícios</a>
-        <a href="#">Prevenção</a>
-    </nav>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="eyebrow"><span class="eyebrow-line"></span> SAÚDE E SEGURANÇA NO TRABALHO</span>
+                <h1>Um ambiente melhor começa com <span>ergonomia.</span></h1>
+                <p>Mais conforto, segurança e qualidade de vida. Entenda como pequenas mudanças no ambiente e na rotina podem fazer uma grande diferença.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#conceito">Explorar conteúdo <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="#prevencao">Conheça as práticas <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="hero-note">
+                    <span class="note-icon">✓</span>
+                    <span>Informação para ambientes de trabalho mais saudáveis</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="image-frame">
+                    <img src="IMAGENS/ergonomia.jpeg" alt="Estação de trabalho organizada e adaptada para favorecer a ergonomia">
+                </div>
+                <div class="floating-card">
+                    <span class="floating-icon">✳</span>
+                    <div><strong>Bem-estar em foco</strong><small>Conforto também é prevenção.</small></div>
+                </div>
+                <div class="visual-caption">ERGONOMIA NA PRÁTICA <span>01 / 05</span></div>
+            </div>
+            <div class="hero-index" aria-hidden="true">01</div>
+        </section>
 
-   
-<main>
-    <section>
-        <h2>Bem-vindo ao nosso site!</h2>
+        <section class="intro section-shell" id="conceito">
+            <div class="section-heading">
+                <span class="section-kicker">01 — CONCEITO</span>
+                <h2>O trabalho deve se adaptar às pessoas.</h2>
+            </div>
+            <div class="intro-copy">
+                <p class="lead">Ergonomia é a área que estuda a relação entre as pessoas, as atividades que realizam e os elementos do ambiente.</p>
+                <p>Seu objetivo é adaptar o trabalho às características e necessidades humanas, considerando aspectos físicos, cognitivos e organizacionais. Isso envolve desde a altura de uma cadeira até a organização das tarefas e dos horários.</p>
+            </div>
+        </section>
 
-        <p>
-            A ergonomia é fundamental para garantir saúde,
-            conforto e segurança no ambiente de trabalho.
-        </p>
+        <section class="benefits-section section-shell" id="beneficios">
+            <div class="section-topline">
+                <div>
+                    <span class="section-kicker">02 — RESULTADOS</span>
+                    <h2>Por que a ergonomia importa?</h2>
+                </div>
+                <p>Um ambiente bem planejado favorece as pessoas e também contribui para a qualidade do trabalho.</p>
+            </div>
+            <div class="benefit-grid">
+                <article class="info-card">
+                    <span class="card-number">01</span>
+                    <span class="card-symbol">⌁</span>
+                    <h3>Mais conforto</h3>
+                    <p>Reduz desconfortos durante as atividades e torna o espaço mais adequado às necessidades de cada pessoa.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-number">02</span>
+                    <span class="card-symbol">＋</span>
+                    <h3>Prevenção</h3>
+                    <p>Ajuda a identificar e controlar fatores que podem contribuir para dores, fadiga e problemas relacionados ao trabalho.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-number">03</span>
+                    <span class="card-symbol">↗</span>
+                    <h3>Qualidade</h3>
+                    <p>Condições adequadas favorecem a concentração, a organização das tarefas e a eficiência das atividades.</p>
+                </article>
+            </div>
+        </section>
 
-        <img src="Imagens/ergonomia.jpeg"
-             alt="Ambiente de trabalho ergonomicamente adequado"
-             class="imagem-principal">
+        <section class="risk-section" id="riscos">
+            <div class="risk-inner section-shell">
+                <div class="risk-copy">
+                    <span class="section-kicker">03 — ATENÇÃO AOS SINAIS</span>
+                    <h2>O que acontece quando a ergonomia é ignorada?</h2>
+                    <p>Posturas inadequadas, repetição excessiva de movimentos, mobiliário mal ajustado e pausas insuficientes podem aumentar o desconforto e o risco de problemas relacionados ao trabalho.</p>
+                    <a class="text-link light-link" href="#prevencao">Veja como prevenir <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="risk-list">
+                    <div class="risk-item"><span>01</span><div><strong>Desconforto muscular</strong><small>Tensão e dores associadas às condições de trabalho.</small></div></div>
+                    <div class="risk-item"><span>02</span><div><strong>Fadiga</strong><small>Cansaço físico e mental ao longo da jornada.</small></div></div>
+                    <div class="risk-item"><span>03</span><div><strong>Esforço repetitivo</strong><small>Sobrecarga causada por movimentos frequentes.</small></div></div>
+                    <div class="risk-item"><span>04</span><div><strong>Queda de concentração</strong><small>Desconforto pode dificultar a atenção nas tarefas.</small></div></div>
+                </div>
+            </div>
+        </section>
 
-        <h2>Por que a ergonomia é importante?</h2>
+        <section class="prevention-section section-shell" id="prevencao">
+            <div class="section-topline">
+                <div>
+                    <span class="section-kicker">04 — APLICAÇÃO</span>
+                    <h2>Ergonomia no dia a dia</h2>
+                </div>
+                <p>Algumas medidas simples ajudam a construir uma rotina mais confortável e segura.</p>
+            </div>
+            <div class="practice-layout">
+                <div class="practice-feature">
+                    <span class="feature-label">NO POSTO DE TRABALHO</span>
+                    <h3>Ajuste o ambiente. Cuide da sua rotina.</h3>
+                    <p>Observe o espaço, os equipamentos e a forma como as atividades são realizadas. A adequação deve considerar a tarefa e as características de cada pessoa.</p>
+                </div>
+                <div class="practice-list">
+                    <div class="practice-item"><span class="check">✓</span><p><strong>Ajuste cadeira e mesa</strong><br>Busque uma posição confortável e estável para trabalhar.</p></div>
+                    <div class="practice-item"><span class="check">✓</span><p><strong>Organize a tela</strong><br>Posicione o monitor para evitar inclinar ou girar o pescoço continuamente.</p></div>
+                    <div class="practice-item"><span class="check">✓</span><p><strong>Alterne as atividades</strong><br>Quando possível, varie tarefas e evite permanecer muito tempo na mesma posição.</p></div>
+                    <div class="practice-item"><span class="check">✓</span><p><strong>Respeite as pausas</strong><br>Faça pausas previstas na rotina e siga as orientações de saúde e segurança.</p></div>
+                </div>
+            </div>
+        </section>
 
-        <p>
-            Ela ajuda a prevenir problemas relacionados ao trabalho,
-            melhora a postura e proporciona mais qualidade de vida.
-        </p>
-    </section>
-</main>
+        <section class="closing-banner">
+            <div>
+                <span class="section-kicker">05 — CONCLUSÃO</span>
+                <h2>Ergonomia não é luxo. É cuidado com as pessoas.</h2>
+                <p>Promover ambientes saudáveis é uma responsabilidade compartilhada e um investimento em qualidade de vida.</p>
+            </div>
+            <a class="button button-light" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+        </section>
+    </main>
 
-
-    <footer>
-        <p>Projeto sobre Ergonomia</p>
+    <footer class="footer">
+        <a class="brand footer-brand" href="#inicio"><span class="brand-mark">E</span><span>ERGONOMIA<span class="brand-dot">.</span></span></a>
+        <p>Projeto educativo sobre saúde, conforto e segurança no trabalho.</p>
+        <span class="copyright">© <span id="current-year"></span> — Todos os direitos reservados.</span>
     </footer>
 
     <script src="JS/script.js"></script>
 </body>
 </html>
-
