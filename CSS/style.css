@@ -684,3 +684,63 @@ button { font: inherit; }
     .self-check-options { grid-template-columns: 1fr 1fr; }
     .self-check-actions { align-items: flex-start; flex-direction: column; }
 }
+
+
+/* Indicador visual do resultado da autoavaliação */
+.self-check-result .self-check-level {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 12px;
+    padding: 6px 11px;
+    border-radius: 30px;
+    background: #edf5ff;
+    color: #145db0;
+    font-size: 11px;
+    font-weight: 700;
+}
+.self-check-result.level-good .self-check-level {
+    background: #e8f6ef;
+    color: #176b43;
+}
+.self-check-result.level-mid .self-check-level {
+    background: #fff5df;
+    color: #8a5a00;
+}
+.self-check-result.level-low .self-check-level {
+    background: #fff0ed;
+    color: #a33d2d;
+}
+.self-check-progress {
+    height: 10px;
+    margin-top: 12px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e8edf4;
+}
+.self-check-progress-fill {
+    height: 100%;
+    width: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--blue), var(--cyan));
+    transition: width .5s ease;
+}
+.self-check-result.level-good .self-check-progress-fill {
+    background: linear-gradient(90deg, #218653, #62c995);
+}
+.self-check-result.level-mid .self-check-progress-fill {
+    background: linear-gradient(90deg, #c28a19, #f0c45e);
+}
+.self-check-result.level-low .self-check-progress-fill {
+    background: linear-gradient(90deg, #c4513f, #ed927e);
+}
+.self-check-scale {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .self-check-progress-fill { transition: none; }
+}
