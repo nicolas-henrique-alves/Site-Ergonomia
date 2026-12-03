@@ -543,3 +543,144 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
     .dimension-card { transition: none; }
 }
+
+
+/* Questionário de autoavaliação ergonômica */
+.self-check-section {
+    padding-top: 100px;
+    padding-bottom: 105px;
+    background: #f4f7fb;
+}
+.self-check-heading {
+    max-width: 720px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+.self-check-heading h2 {
+    margin-top: 14px;
+    color: var(--ink);
+    font: 800 clamp(30px, 3.2vw, 42px)/1.2 "Manrope", sans-serif;
+    letter-spacing: -1.4px;
+}
+.self-check-heading > p {
+    margin-top: 15px;
+    color: var(--muted);
+    font-size: 14px;
+}
+.self-check-form {
+    max-width: 850px;
+    margin: 0 auto;
+}
+.self-check-questions {
+    display: grid;
+    gap: 14px;
+}
+.self-check-question {
+    min-width: 0;
+    padding: 23px 25px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: #fff;
+}
+.self-check-question legend {
+    width: 100%;
+    margin-bottom: 15px;
+    color: var(--ink);
+    font: 700 14px/1.55 "Manrope", sans-serif;
+}
+.self-check-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 9px;
+}
+.self-check-option {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 9px 11px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    color: var(--muted);
+    font-size: 12px;
+    cursor: pointer;
+    transition: border-color .2s, background .2s, color .2s;
+}
+.self-check-option:has(input:checked) {
+    border-color: var(--blue);
+    background: #edf5ff;
+    color: var(--navy);
+    font-weight: 700;
+}
+.self-check-option input {
+    accent-color: var(--blue);
+}
+.self-check-option:focus-within {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
+}
+.self-check-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 25px;
+}
+.self-check-actions > p {
+    max-width: 360px;
+    color: var(--muted);
+    font-size: 11px;
+}
+.self-check-result {
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 28px;
+    border: 1px solid rgba(22, 119, 232, .2);
+    border-left: 4px solid var(--blue);
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: var(--card-shadow);
+}
+.self-check-result h3 {
+    color: var(--ink);
+    font: 800 21px "Manrope", sans-serif;
+}
+.self-check-result p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 13px;
+}
+.self-check-result ul {
+    margin: 12px 0 0 20px;
+    color: var(--muted);
+    font-size: 13px;
+}
+.self-check-result .self-check-score {
+    display: inline-block;
+    margin-top: 13px;
+    color: var(--blue);
+    font: 800 13px "Manrope", sans-serif;
+}
+.self-check-reset {
+    margin-top: 20px;
+    padding: 10px 15px;
+    border: 1px solid var(--blue);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--blue);
+    font-weight: 700;
+    cursor: pointer;
+}
+.self-check-reset:hover {
+    background: #edf5ff;
+}
+@media (max-width: 760px) {
+    .self-check-section { padding-top: 72px; padding-bottom: 78px; }
+    .self-check-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+    .self-check-question { padding: 19px 16px; }
+    .self-check-options { grid-template-columns: 1fr 1fr; }
+    .self-check-actions { align-items: flex-start; flex-direction: column; }
+}
