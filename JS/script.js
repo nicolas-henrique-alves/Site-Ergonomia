@@ -131,8 +131,12 @@ if (selfCheckForm && selfCheckQuestions && selfCheckResult) {
         let title;
         let description;
         let recommendations;
+        let level;
+        let levelClass;
 
         if (score >= 19) {
+            level = "Boa atenção aos hábitos ergonômicos";
+            levelClass = "level-good";
             title = "Seus hábitos demonstram boa atenção à ergonomia.";
             description = "Você relata adotar várias práticas positivas na rotina. Continue observando seu conforto e ajustando o ambiente sempre que necessário.";
             recommendations = [
@@ -140,6 +144,8 @@ if (selfCheckForm && selfCheckQuestions && selfCheckResult) {
                 "Revise os ajustes do espaço quando mudar de tarefa ou equipamento."
             ];
         } else if (score >= 12) {
+            level = "Hábitos em desenvolvimento";
+            levelClass = "level-mid";
             title = "Você já tem alguns bons hábitos, mas há pontos a melhorar.";
             description = "Algumas práticas ergonômicas aparecem na sua rotina, mas outras podem receber mais atenção. Escolha uma mudança possível para começar.";
             recommendations = [
@@ -148,6 +154,8 @@ if (selfCheckForm && selfCheckQuestions && selfCheckResult) {
                 "Confira se cadeira, mesa e tela estão ajustadas às suas necessidades."
             ];
         } else {
+            level = "Atenção: vale rever alguns hábitos";
+            levelClass = "level-low";
             title = "Sua rotina merece mais atenção à ergonomia.";
             description = "Suas respostas indicam que várias práticas de cuidado ainda não fazem parte da rotina. Faça ajustes gradualmente e procure orientação no ambiente de estudo ou trabalho quando necessário.";
             recommendations = [
@@ -157,9 +165,16 @@ if (selfCheckForm && selfCheckQuestions && selfCheckResult) {
             ];
         }
 
+        const percentage = Math.round((score / 24) * 100);
+        selfCheckResult.className = `self-check-result ${levelClass}`;
         selfCheckResult.innerHTML = `
             <h3>${title}</h3>
-            <span class="self-check-score">Pontuação de hábitos: ${score} de 24</span>
+            <span class="self-check-level">${level}</span>
+            <span class="self-check-score">Pontuação: ${score} de 24 (${percentage}%)</span>
+            <div class="self-check-progress" role="progressbar" aria-label="Pontuação da autoavaliação" aria-valuemin="0" aria-valuemax="24" aria-valuenow="${score}">
+                <div class="self-check-progress-fill" style="width: ${percentage}%"></div>
+            </div>
+            <div class="self-check-scale"><span>0 — Precisa de atenção</span><span>24 — Mais práticas positivas</span></div>
             <p>${description}</p>
             <ul>${recommendations.map(item => `<li>${item}</li>`).join("")}</ul>
             <p>Esta é uma autoavaliação educativa, não uma avaliação clínica ou diagnóstico. O resultado depende das suas respostas e não substitui uma análise individual do ambiente.</p>
@@ -172,6 +187,7 @@ if (selfCheckForm && selfCheckQuestions && selfCheckResult) {
             selfCheckForm.reset();
             selfCheckResult.hidden = true;
             selfCheckResult.innerHTML = "";
+            selfCheckResult.className = "self-check-result";
             selfCheckForm.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
         });
     });
