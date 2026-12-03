@@ -181,3 +181,19 @@ button { font: inherit; }
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
     .reveal { opacity: 1; transform: none; }
 }
+
+/* Layout das páginas internas */
+.page-hero { padding: 90px max(10vw, 28px) 85px; color: #fff; background: radial-gradient(circle at 85% 20%, #123c63 0, transparent 32%), var(--navy); }
+.page-hero h1 { max-width: 850px; margin-top: 18px; font: 800 clamp(38px, 5vw, 58px)/1.15 "Manrope", sans-serif; letter-spacing: -2px; }
+.page-hero p { max-width: 700px; margin-top: 20px; color: #bdccdc; font-size: 15px; }
+.topic-content { min-height: 420px; padding-top: 75px; padding-bottom: 95px; }
+.topic-content .intro { padding-top: 0; padding-bottom: 20px; }
+.topic-content .lead { color: var(--ink); font: 600 19px/1.6 "Manrope", sans-serif; }
+.topic-content > .risk-list { max-width: 850px; margin-top: 30px; border-top: 1px solid var(--line); }
+.topic-content > .risk-list .risk-item { border-color: var(--line); }
+.topic-content > .risk-list .risk-item strong { color: var(--ink); }
+.topic-content > .risk-list .risk-item small { color: var(--muted); }
+@media (max-width: 680px) {
+    .page-hero { padding: 65px 25px; }
+    .topic-content { padding-top: 55px; padding-bottom: 70px; }
+}
