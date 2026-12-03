@@ -197,3 +197,17 @@ button { font: inherit; }
     .page-hero { padding: 65px 25px; }
     .topic-content { padding-top: 55px; padding-bottom: 70px; }
 }
+
+
+/* Centralização dos títulos das páginas internas */
+.page-hero {
+    text-align: center;
+}
+.page-hero .eyebrow {
+    justify-content: center;
+}
+.page-hero h1,
+.page-hero p {
+    margin-left: auto;
+    margin-right: auto;
+}
