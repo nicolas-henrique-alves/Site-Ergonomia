@@ -460,3 +460,86 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
     .info-card, .practice-item, .topic-image img { transition: none; }
 }
+
+
+/* Destaques das três dimensões da ergonomia */
+.dimensions-section {
+    padding-top: 92px;
+    padding-bottom: 100px;
+}
+.dimensions-heading {
+    max-width: 680px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+.dimensions-heading h2 {
+    margin-top: 14px;
+    font: 800 clamp(30px, 3.2vw, 42px)/1.2 "Manrope", sans-serif;
+    letter-spacing: -1.4px;
+    color: var(--ink);
+}
+.dimensions-heading > p {
+    max-width: 590px;
+    margin: 16px auto 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+.dimensions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.dimension-card {
+    position: relative;
+    min-height: 250px;
+    padding: 32px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: linear-gradient(145deg, #fff, #f8fbff);
+    box-shadow: 0 10px 28px rgba(7, 27, 51, .055);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.dimension-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(22, 119, 232, .25);
+    box-shadow: 0 20px 42px rgba(7, 27, 51, .11);
+}
+.dimension-number {
+    position: absolute;
+    top: 23px;
+    right: 25px;
+    color: #aab8c8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.dimension-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #eaf4ff;
+    color: var(--blue);
+    font-size: 26px;
+}
+.dimension-card h3 {
+    margin-top: 24px;
+    color: var(--ink);
+    font: 800 20px "Manrope", sans-serif;
+}
+.dimension-card p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+@media (max-width: 760px) {
+    .dimensions-section { padding-top: 70px; padding-bottom: 75px; }
+    .dimensions-grid { grid-template-columns: 1fr; gap: 14px; }
+    .dimension-card { min-height: 0; padding: 27px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .dimension-card { transition: none; }
+}
